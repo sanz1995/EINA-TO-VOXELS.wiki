@@ -1,14 +1,17 @@
 ### Pre-requisitos
-* mono
-* python
+Para ejecutar la aplicación es necesario utilizar python2.7+
+
+La aplicación utiliza las siguientes dependencias
+* utm
+* osmapi
+* laspy
   
-  
-  
+Estas dependencias pueden instalarse con pip:
+
+    pip install -r requirements.txt
 
 ### Ejecución
-Es necesario seguir los siguientes pasos para ejecutar las dos partes del proyecto desde una máquina Linux
-* toVoxels: Situarse en la carpeta toVoxels/src y ejecutar "python main.py"
-* toNBT: Situarse en la carpeta toNBT/EINA y ejecutar primero "xbuild EINA.csproj" y luego "mono bin/*.exe"
 
+El programa recibe como parámetros, la dirección en la que se encuentra el fichero .las con el que se generará el mundo y la dirección del fichero de salida de la aplicación.
 
-Una vez se han ejecutado las dos parte se habrá generado el mundo en Minecraft en la carpeta toNBT/EINA/resources/EINA-MAP. Si se copia esa carpeta a la carpeta en la que se guardan los mundos en un cliente de Minecraft(Minecraft/run/saves) ya estará disponible para su uso.
+    python main.py area.las out.txt
