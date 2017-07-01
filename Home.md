@@ -1,4 +1,4 @@
-# ¡Bienvenido a la wiki de EINA-ON-MINECRAFT!
+# ¡Bienvenido a la wiki de EINA-TO-VOXELS!
 
 ## ¿Que es lo que quieres ver?
 * [Estructura de la aplicación](https://github.com/sanz1995/EINA-ON-MINECRAFT/wiki/Estructura-de-la-aplicaci%C3%B3n)
