@@ -42,16 +42,11 @@ Genera un fichero de salida en dest.
 
 Donde:
 
-### x: 
-coordenada x de dicho bloque.
+**x:** coordenada x de dicho bloque.
 
-### y:
-coordenada y de dicho bloque.
+**y:** coordenada y de dicho bloque.
 
-### z:
-coordenada z de dicho bloque.
+**z:** coordenada z de dicho bloque.
 
-### t: 
-tipo de bloque [0-19].
-
+**t:** tipo de bloque [0-19].
 
