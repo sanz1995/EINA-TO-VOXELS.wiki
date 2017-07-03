@@ -37,15 +37,21 @@ Genera paredes entre bloques que estén a diferente altura.
 
 Genera un fichero de salida en dest.
 
-Cada linea de dicho fichero sigue el siguiente formato:
-x y z t
+## Cada linea de dicho fichero sigue el siguiente formato:
+    x y z t
 
-x: coordenada x de dicho bloque.
+Donde:
 
-y: coordenada y de dicho bloque.
+### x: 
+coordenada x de dicho bloque.
 
-z: coordenada z de dicho bloque.
+### y:
+coordenada y de dicho bloque.
 
-t: tipo de bloque [0-19].
+### z:
+coordenada z de dicho bloque.
+
+### t: 
+tipo de bloque [0-19].
 
 
