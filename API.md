@@ -1,5 +1,5 @@
 
-# Map()
+# World()
 
 Constructor de la clase. Inicializa los valores para que pueda ser utilizada.
 
@@ -33,7 +33,7 @@ Sitúa una señal en las coordenadas respecto al mapa.
 
 Genera paredes entre bloques que estén a diferente altura.
 
-# writeMatrix(dest)
+# exportWorld(dest)
 
 Genera un fichero de salida en dest.
 
