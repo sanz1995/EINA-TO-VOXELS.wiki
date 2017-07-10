@@ -50,3 +50,11 @@ Donde:
 
 **t:** tipo de bloque [0-19].
 
+# changeBrightness(red, green, blue)
+
+red, green y blue son listas que contienen un valor en formato rgb para cada uno de sus indices. 
+Modifica los valores de red, green y blue para aumentar la luminosidad.
+
+# splitFile(src, dest, x1, y1, x2, y2)
+
+src es la dirección en la que se encuentra un fichero .las. Crea un nuevo fichero .las entre (x1,y1) y (x2,y2) en coordenadas UTM. El nuevo fichero se guarda en dest.
